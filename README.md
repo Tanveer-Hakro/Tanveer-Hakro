@@ -16,6 +16,13 @@
   alt="Profile Views"
 />
 
+<a href="https://scholar.google.com/citations?user=OyrGUV4AAAAJ&amp;hl=en">
+  <img
+    src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&amp;logo=googlescholar&amp;logoColor=white"
+    alt="Google Scholar"
+  />
+</a>
+
 </div>
 
 ---
@@ -32,6 +39,15 @@ My work primarily focuses on **Environmental AI, drought and climate forecasting
 `Machine Learning` • `NLP` • `Computer Vision` • `Spatiotemporal Modeling`
 
 </div>
+
+---
+
+## 📚 Publications & Citations
+
+<!-- GOOGLE_SCHOLAR:START -->
+<!-- GOOGLE_SCHOLAR:END -->
+
+[View my full publication list and current citation counts on Google Scholar](https://scholar.google.com/citations?user=OyrGUV4AAAAJ&hl=en)
 
 ---
 
