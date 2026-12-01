@@ -1,345 +1,118 @@
-<div align="center">
+<h1 align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102439,55:154D62,100:0F766E&amp;height=176&amp;section=header&amp;text=Tanveer&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=45" width="100%" alt="Tanveer" />
+</h1>
 
-# Hi, I'm Tanveer 👋
+<p align="center"><strong>Environmental AI · Machine Learning · Data Science</strong></p>
 
-### Artificial Intelligence • Data Science • Environmental AI
+<p align="center">
+  <a href="#research-focus">Research Focus</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
+  <a href="#technical-stack">Technical Stack</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GitHub Activity</a>
+</p>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&center=true&vCenter=true&width=850&lines=Environmental+AI+%26+Drought+Forecasting;Machine+Learning+%26+Deep+Learning;Time-Series+Forecasting;Natural+Language+Processing;Computer+Vision"
-  alt="Research Interests"
-/>
+## Research Focus
 
-<br>
+I use machine learning and deep learning to study **drought, rainfall, and climate**, with an emphasis on time-series forecasting and spatiotemporal modeling. My other projects apply natural language processing and computer vision to news classification, image segmentation, and traffic video.
 
-<img
-  src="https://komarev.com/ghpvc/?username=Tanveer-Hakro&style=flat-square&label=Profile+Views"
-  alt="Profile Views"
-/>
+## Featured Projects
 
-<a href="https://scholar.google.com/citations?user=OyrGUV4AAAAJ&amp;hl=en">
-  <img
-    src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&amp;logo=googlescholar&amp;logoColor=white"
-    alt="Google Scholar"
-  />
-</a>
+### Environmental Forecasting
 
-</div>
+<table>
+  <tr>
+    <td width="47%" valign="top">
+      <p><strong><a href="https://github.com/Tanveer-Hakro/ARIMA-Drought-Forecasting-SPEI">Drought Forecasting with SPEI</a></strong><br />
+      Forecasts monthly SPEI-01 for Islamabad with rolling ARIMA and compares predictions with a persistence baseline.</p>
+      <p><strong><a href="https://github.com/Tanveer-Hakro/SARIMAX-Belfast-Rainfall-Forecasting">Belfast Rainfall Forecasting</a></strong><br />
+      Tests whether temperature, humidity, cloud cover, and wind improve monthly rainfall forecasts.</p>
+    </td>
+    <td width="53%" valign="middle" align="center">
+      <a href="https://github.com/Tanveer-Hakro/SARIMAX-Belfast-Rainfall-Forecasting">
+        <img src="https://raw.githubusercontent.com/Tanveer-Hakro/SARIMAX-Belfast-Rainfall-Forecasting/main/figures/selected_sarimax_forecast_with_ci.png" width="385" alt="Observed Belfast rainfall and the SARIMAX forecast with an uncertainty interval" />
+      </a>
+      <br /><sub>Belfast monthly rainfall forecast</sub>
+    </td>
+  </tr>
+</table>
 
----
+### Applied Machine Learning
 
-## 👨‍💻 About My Work
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Tanveer-Hakro/comparative-news-classification">News Topic Classification</a></strong>
+      <p>Benchmarks LSTM and transformer models on AG News and HuffPost to compare accuracy across two topic classification tasks.</p>
+      <a href="https://github.com/Tanveer-Hakro/comparative-news-classification">
+        <img src="https://raw.githubusercontent.com/Tanveer-Hakro/comparative-news-classification/main/assets/huffpost_accuracy.png" width="370" alt="Test accuracy across models in the HuffPost news classification benchmark" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Tanveer-Hakro/unet-coco-person-segmentation">U-Net Person Segmentation</a></strong>
+      <p>Trains a U-Net on MS COCO to separate people from the background and visualize prediction uncertainty.</p>
+      <a href="https://github.com/Tanveer-Hakro/unet-coco-person-segmentation">
+        <img src="https://raw.githubusercontent.com/Tanveer-Hakro/unet-coco-person-segmentation/main/assets/qualitative_segmentation.png" width="370" alt="Example COCO images, ground-truth masks, and predicted person masks" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong><a href="https://github.com/Tanveer-Hakro/Traffic-Violation-Control">Traffic Violation Detection</a></strong>
+      <p>Applies YOLO and PaddleOCR to detect traffic violations and recognize license plates in video.</p>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Tanveer-Hakro/svm-iris-learning-project">SVM Decision Boundaries</a></strong>
+      <p>Compares linear and RBF kernels on the Iris dataset and visualizes the boundaries between species.</p>
+    </td>
+  </tr>
+</table>
 
-I am interested in building **data-driven and AI-based solutions for scientific and real-world problems**.
+## Technical Stack
 
-My work primarily focuses on **Environmental AI, drought and climate forecasting, time-series modeling, machine learning, and deep learning**, while I also explore applications in **Natural Language Processing and Computer Vision**.
+| Area | Tools |
+| --- | --- |
+| **Languages & databases** | <img src="https://skillicons.dev/icons?i=python,cpp,java,js,postgres,matlab" height="34" alt="" /><br />Python · C++ · Java · JavaScript · SQL · PostgreSQL · MATLAB |
+| **Machine learning & data science** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" height="34" alt="" /><br />PyTorch · TensorFlow · scikit-learn · OpenCV · pandas · NumPy |
+| **Distributed computing** | <img src="https://cdn.simpleicons.org/apachehadoop/149ECA" height="28" alt="" /> &nbsp; <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="28" alt="" /><br />Apache Hadoop · HDFS · MapReduce · YARN · Apache Spark · PySpark · Spark SQL |
+| **Development & research** | <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,latex" height="34" alt="" /> &nbsp; <img src="https://cdn.simpleicons.org/jupyter/F37626" height="30" alt="" /> &nbsp; <img src="https://cdn.simpleicons.org/anaconda/44A833" height="30" alt="" /><br />Git · GitHub · VS Code · PyCharm · LaTeX · Jupyter · Anaconda |
 
-<div align="center">
+## GitHub Activity
 
-`Environmental AI` • `Drought Forecasting` • `Time Series` • `Deep Learning`  
-`Machine Learning` • `NLP` • `Computer Vision` • `Spatiotemporal Modeling`
-
-</div>
-
----
-
-# 🧰 Technologies & Tools
-
-### 💻 Languages & Databases
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,postgres" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQL-Database-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB-Scientific%20Computing-0076A8?style=flat-square"/>
-
-</div>
-
-<br>
-
-### 🤖 Machine Learning & Data Science
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=flat-square&logo=numpy&logoColor=white"/>
-
-</div>
-
-<br>
-
-### 🗃️ Big Data & Distributed Computing
-
-<div align="center">
-
-<img
-  src="https://cdn.simpleicons.org/apachehadoop/66CCFF"
-  height="52"
-  alt="Apache Hadoop"
-  title="Apache Hadoop"
-/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img
-  src="https://cdn.simpleicons.org/apachespark/E25A1C"
-  height="52"
-  alt="Apache Spark"
-  title="Apache Spark"
-/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Apache%20Hadoop-Big%20Data-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/HDFS-Distributed%20Storage-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/MapReduce-Distributed%20Processing-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
-<img src="https://img.shields.io/badge/YARN-Resource%20Management-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Apache%20Spark-Analytics-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-Distributed%20Computing-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spark%20SQL-Data%20Processing-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-
-</div>
-
-<br>
-
-### 🛠️ Development & Research Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,latex" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anaconda-Python%20Environment-44A833?style=flat-square&logo=anaconda&logoColor=white"/>
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Tanveer-Hakro/ARIMA-Drought-Forecasting-SPEI">
+<p align="center">
+  <img src="./metrics-calendar.svg" width="47%" alt="GitHub contribution calendar" />
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=ARIMA-Drought-Forecasting-SPEI&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=ARIMA-Drought-Forecasting-SPEI&theme=light_github_repocard"
-      alt="ARIMA Drought Forecasting using SPEI"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+    <img src="./profile-3d-contrib/profile-green.svg" width="47%" alt="3D view of GitHub contributions" />
   </picture>
-</a>
+</p>
 
-<a href="https://github.com/Tanveer-Hakro/comparative-news-classification">
+<details>
+<summary><strong>Profile statistics, languages, and contribution history</strong></summary>
+
+<p align="center">
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=comparative-news-classification&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=comparative-news-classification&theme=light_github_repocard"
-      alt="Comparative News Classification"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Tanveer-Hakro&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;theme=dark_github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=Tanveer-Hakro&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;theme=light_github" width="52%" alt="GitHub profile statistics" />
   </picture>
-</a>
-
-<br>
-
-<a href="https://github.com/Tanveer-Hakro/unet-coco-person-segmentation">
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=unet-coco-person-segmentation&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=unet-coco-person-segmentation&theme=light_github_repocard"
-      alt="U-Net Person Segmentation"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Tanveer-Hakro&amp;layout=compact&amp;langs_count=6&amp;hide=Jupyter%20Notebook&amp;theme=dark_github" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tanveer-Hakro&amp;layout=compact&amp;langs_count=6&amp;hide=Jupyter%20Notebook&amp;theme=light_github" width="44%" alt="Most used languages in public repositories" />
   </picture>
-</a>
+</p>
 
-<a href="https://github.com/Tanveer-Hakro/SARIMAX-Belfast-Rainfall-Forecasting">
+<p align="center">
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=SARIMAX-Belfast-Rainfall-Forecasting&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=SARIMAX-Belfast-Rainfall-Forecasting&theme=light_github_repocard"
-      alt="SARIMAX Rainfall Forecasting"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Tanveer-Hakro&amp;theme=github-dark-blue&amp;hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=Tanveer-Hakro&amp;theme=default&amp;hide_border=true" width="78%" alt="GitHub contribution streak" />
   </picture>
-</a>
+</p>
 
-<br>
+<p align="center">
+  <img src="./metrics-code.svg" width="80%" alt="Code activity metrics" />
+</p>
 
-<a href="https://github.com/Tanveer-Hakro/Traffic-Violation-Control">
-  <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=Traffic-Violation-Control&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=Traffic-Violation-Control&theme=light_github_repocard"
-      alt="AI Traffic Violation Detection"
-    />
-  </picture>
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Tanveer-Hakro&amp;style=flat-square&amp;label=Profile%20Views&amp;color=0F766E" alt="Profile views" />
+</p>
 
-<a href="https://github.com/Tanveer-Hakro/svm-iris-learning-project">
-  <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=svm-iris-learning-project&theme=dark_github_repocard"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      width="48%"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=Tanveer-Hakro&repo=svm-iris-learning-project&theme=light_github_repocard"
-      alt="SVM Iris Learning Project"
-    />
-  </picture>
-</a>
-
-</div>
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<picture>
-  <source
-    srcset="https://github-stats-extended.vercel.app/api?username=Tanveer-Hakro&show_icons=true&include_all_commits=true&rank_icon=github&theme=dark_github"
-    media="(prefers-color-scheme: dark)"
-  />
-  <img
-    height="175em"
-    src="https://github-stats-extended.vercel.app/api?username=Tanveer-Hakro&show_icons=true&include_all_commits=true&rank_icon=github&theme=light_github"
-    alt="GitHub Statistics"
-  />
-</picture>
-
-<img
-  height="175em"
-  src="https://streak-stats.demolab.com?user=Tanveer-Hakro&theme=transparent&hide_border=true"
-  alt="GitHub Streak"
-/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img
-  width="92%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Tanveer-Hakro&theme=github-compact&hide_border=true&area=true"
-  alt="GitHub Activity Graph"
-/>
-
-</div>
-
----
-
-## 🧑‍💻 Language Activity
-
-<div align="center">
-
-<picture>
-  <source
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Tanveer-Hakro&layout=compact&langs_count=6&hide=Jupyter%20Notebook&theme=dark_github"
-    media="(prefers-color-scheme: dark)"
-  />
-  <img
-    height="180em"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tanveer-Hakro&layout=compact&langs_count=6&hide=Jupyter%20Notebook&theme=light_github"
-    alt="Top Programming Languages"
-  />
-</picture>
-</div>
-
----
-
-## 📅 Contribution Activity
-
-<div align="center">
-
-<img
-  src="./metrics-calendar.svg"
-  width="68%"
-  alt="Contribution Activity"
-/>
-
-</div>
-
----
-
-## 💻 Code Activity
-
-<div align="center">
-
-<img
-  src="./metrics-code.svg"
-  width="66%"
-  alt="Code Activity"
-/>
-
-</div>
-
----
-
-## 🌇 3D Contribution Graph
-
-<div align="center">
-
-<img
-  src="./profile-3d-contrib/profile-night-green.svg"
-  width="72%"
-  alt="3D Contribution Graph"
-/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🔬 Research Interests
-
-🌍 **Environmental AI** &nbsp; • &nbsp;
-🌦️ **Drought Forecasting** &nbsp; • &nbsp;
-📈 **Time-Series Forecasting**
-
-<br>
-
-🧠 **Deep Learning** &nbsp; • &nbsp;
-📝 **Natural Language Processing** &nbsp; • &nbsp;
-👁️ **Computer Vision**
-
-<br><br>
-
-<sub>
-Exploring intelligent methods for scientific, environmental, and data-driven applications.
-</sub>
-
-</div>
+</details>
