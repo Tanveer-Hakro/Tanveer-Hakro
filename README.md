@@ -42,15 +42,6 @@ My work primarily focuses on **Environmental AI, drought and climate forecasting
 
 ---
 
-## 📚 Publications & Citations
-
-<!-- GOOGLE_SCHOLAR:START -->
-<!-- GOOGLE_SCHOLAR:END -->
-
-[View my full publication list and current citation counts on Google Scholar](https://scholar.google.com/citations?user=OyrGUV4AAAAJ&hl=en)
-
----
-
 # 🧰 Technologies & Tools
 
 ### 💻 Languages & Databases
