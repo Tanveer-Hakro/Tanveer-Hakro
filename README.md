@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102439,55:154D62,100:0F766E&amp;height=176&amp;section=header&amp;text=Tanveer&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=45" width="100%" alt="Tanveer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102439,55:154D62,100:0F766E&amp;height=176&amp;section=header&amp;text=Tanveer&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=45" width="100%" alt="Tanveer Ahmed" />
 </h1>
 
 <p align="center"><strong>Environmental AI · Machine Learning · Data Science</strong></p>
